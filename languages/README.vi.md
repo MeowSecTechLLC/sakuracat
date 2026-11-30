@@ -16,7 +16,7 @@
   <a href="../downloads/README.vi.md"><strong>Tải ứng dụng chính thức</strong></a>
 </p>
 
-<p><sub>73 tên miền chính thức &nbsp; / &nbsp; Cập nhật lần cuối: 2026-10-12</sub></p>
+<p><sub>83 tên miền chính thức &nbsp; / &nbsp; Cập nhật lần cuối: 2026-11-30</sub></p>
 
 [Truy cập trực tiếp từ Trung Quốc đại lục](#mainland-direct) · [Tên miền chính thức](#official-domains) · [Tối ưu truy cập từ Trung Quốc đại lục](#mainland-domains)
 
@@ -61,22 +61,25 @@ Hiện có nhiều trang web giả mạo (nhái) mạo danh SakuraCat. Vui lòng
 
 ### 01 · `sakuracat.` với các đuôi tên miền khác nhau
 
-**34 tên miền** · Tất cả các tên miền dưới đây đều là tên miền chính thức của SakuraCat.
+**44 tên miền** · Tất cả các tên miền dưới đây đều là tên miền chính thức của SakuraCat.
 
 | Tên miền | Tên miền | Tên miền |
 | :--- | :--- | :--- |
-| `sakuracat.academy` | `sakuracat.best` | `sakuracat.click` |
-| `sakuracat.club` | `sakuracat.college` | `sakuracat.com` |
-| `sakuracat.earth` | `sakuracat.email` | `sakuracat.fans` |
-| `sakuracat.guide` | `sakuracat.help` | `sakuracat.house` |
+| `sakuracat.academy` | `sakuracat.asia` | `sakuracat.band` |
+| `sakuracat.bar` | `sakuracat.best` | `sakuracat.bid` |
+| `sakuracat.casa` | `sakuracat.city` | `sakuracat.click` |
+| `sakuracat.cloud` | `sakuracat.club` | `sakuracat.college` |
+| `sakuracat.com` | `sakuracat.date` | `sakuracat.earth` |
+| `sakuracat.email` | `sakuracat.fans` | `sakuracat.guide` |
+| `sakuracat.help` | `sakuracat.house` | `sakuracat.icu` |
 | `sakuracat.ink` | `sakuracat.io` | `sakuracat.land` |
 | `sakuracat.link` | `sakuracat.me` | `sakuracat.men` |
 | `sakuracat.network` | `sakuracat.one` | `sakuracat.ooo` |
 | `sakuracat.pizza` | `sakuracat.place` | `sakuracat.rip` |
 | `sakuracat.science` | `sakuracat.shop` | `sakuracat.space` |
 | `sakuracat.store` | `sakuracat.tech` | `sakuracat.tools` |
-| `sakuracat.top` | `sakuracat.vip` | `sakuracat.wiki` |
-| `sakuracat.world` |  |  |
+| `sakuracat.top` | `sakuracat.uk` | `sakuracat.vip` |
+| `sakuracat.wiki` | `sakuracat.world` |  |
 
 <a id="mainland-domains"></a>
 

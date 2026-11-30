@@ -16,7 +16,7 @@
   <a href="../downloads/README.ko.md"><strong>공식 클라이언트 다운로드</strong></a>
 </p>
 
-<p><sub>공식 도메인 73개 &nbsp; / &nbsp; 마지막 업데이트: 2026-10-12</sub></p>
+<p><sub>공식 도메인 83개 &nbsp; / &nbsp; 마지막 업데이트: 2026-11-30</sub></p>
 
 [중국 본토 직접 접속](#mainland-direct) · [공식 도메인](#official-domains) · [중국 본토 접속 최적화](#mainland-domains)
 
@@ -61,22 +61,25 @@
 
 ### 01 · `sakuracat.`의 다양한 접미사
 
-**도메인 34개** · 아래는 모두 SakuraCat 공식 도메인입니다.
+**도메인 44개** · 아래는 모두 SakuraCat 공식 도메인입니다.
 
 | 도메인 | 도메인 | 도메인 |
 | :--- | :--- | :--- |
-| `sakuracat.academy` | `sakuracat.best` | `sakuracat.click` |
-| `sakuracat.club` | `sakuracat.college` | `sakuracat.com` |
-| `sakuracat.earth` | `sakuracat.email` | `sakuracat.fans` |
-| `sakuracat.guide` | `sakuracat.help` | `sakuracat.house` |
+| `sakuracat.academy` | `sakuracat.asia` | `sakuracat.band` |
+| `sakuracat.bar` | `sakuracat.best` | `sakuracat.bid` |
+| `sakuracat.casa` | `sakuracat.city` | `sakuracat.click` |
+| `sakuracat.cloud` | `sakuracat.club` | `sakuracat.college` |
+| `sakuracat.com` | `sakuracat.date` | `sakuracat.earth` |
+| `sakuracat.email` | `sakuracat.fans` | `sakuracat.guide` |
+| `sakuracat.help` | `sakuracat.house` | `sakuracat.icu` |
 | `sakuracat.ink` | `sakuracat.io` | `sakuracat.land` |
 | `sakuracat.link` | `sakuracat.me` | `sakuracat.men` |
 | `sakuracat.network` | `sakuracat.one` | `sakuracat.ooo` |
 | `sakuracat.pizza` | `sakuracat.place` | `sakuracat.rip` |
 | `sakuracat.science` | `sakuracat.shop` | `sakuracat.space` |
 | `sakuracat.store` | `sakuracat.tech` | `sakuracat.tools` |
-| `sakuracat.top` | `sakuracat.vip` | `sakuracat.wiki` |
-| `sakuracat.world` |  |  |
+| `sakuracat.top` | `sakuracat.uk` | `sakuracat.vip` |
+| `sakuracat.wiki` | `sakuracat.world` |  |
 
 <a id="mainland-domains"></a>
 
