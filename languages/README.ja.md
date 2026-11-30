@@ -16,7 +16,7 @@
   <a href="../downloads/README.ja.md"><strong>公式クライアントをダウンロード</strong></a>
 </p>
 
-<p><sub>公式ドメイン 73 件 &nbsp; / &nbsp; 最終更新日：2026-10-12</sub></p>
+<p><sub>公式ドメイン 83 件 &nbsp; / &nbsp; 最終更新日：2026-11-30</sub></p>
 
 [中国本土から直接アクセス](#mainland-direct) · [公式ドメイン](#official-domains) · [中国本土向けアクセス最適化](#mainland-domains)
 
@@ -61,22 +61,25 @@
 
 ### 01 · `sakuracat.` の各種サフィックス
 
-**34 ドメイン** · 以下はすべて SakuraCat の公式ドメインです。
+**44 ドメイン** · 以下はすべて SakuraCat の公式ドメインです。
 
 | ドメイン | ドメイン | ドメイン |
 | :--- | :--- | :--- |
-| `sakuracat.academy` | `sakuracat.best` | `sakuracat.click` |
-| `sakuracat.club` | `sakuracat.college` | `sakuracat.com` |
-| `sakuracat.earth` | `sakuracat.email` | `sakuracat.fans` |
-| `sakuracat.guide` | `sakuracat.help` | `sakuracat.house` |
+| `sakuracat.academy` | `sakuracat.asia` | `sakuracat.band` |
+| `sakuracat.bar` | `sakuracat.best` | `sakuracat.bid` |
+| `sakuracat.casa` | `sakuracat.city` | `sakuracat.click` |
+| `sakuracat.cloud` | `sakuracat.club` | `sakuracat.college` |
+| `sakuracat.com` | `sakuracat.date` | `sakuracat.earth` |
+| `sakuracat.email` | `sakuracat.fans` | `sakuracat.guide` |
+| `sakuracat.help` | `sakuracat.house` | `sakuracat.icu` |
 | `sakuracat.ink` | `sakuracat.io` | `sakuracat.land` |
 | `sakuracat.link` | `sakuracat.me` | `sakuracat.men` |
 | `sakuracat.network` | `sakuracat.one` | `sakuracat.ooo` |
 | `sakuracat.pizza` | `sakuracat.place` | `sakuracat.rip` |
 | `sakuracat.science` | `sakuracat.shop` | `sakuracat.space` |
 | `sakuracat.store` | `sakuracat.tech` | `sakuracat.tools` |
-| `sakuracat.top` | `sakuracat.vip` | `sakuracat.wiki` |
-| `sakuracat.world` |  |  |
+| `sakuracat.top` | `sakuracat.uk` | `sakuracat.vip` |
+| `sakuracat.wiki` | `sakuracat.world` |  |
 
 <a id="mainland-domains"></a>
 

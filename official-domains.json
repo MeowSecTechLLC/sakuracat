@@ -1,15 +1,15 @@
 {
   "schema_version": 5,
   "project": "SakuraCat",
-  "updated_on": "2026-10-12",
-  "source": "Cloudflare and NameSilo account inventories collected on 2026-10-11, alias association verified separately, and additional official ownership confirmed by the SakuraCat operator on 2026-10-12",
+  "updated_on": "2026-11-30",
+  "source": "Cloudflare and NameSilo account inventories collected on 2026-10-11, alias association verified separately, and additional official ownership confirmed by the SakuraCat operator on 2026-10-12. The SakuraCat operator confirmed 10 additional official domains on 2026-11-30.",
   "account_inventory_checked_on": "2026-10-11",
-  "domain_count": 73,
+  "domain_count": 83,
   "domain_groups": [
     {
       "id": "sakuracat_suffixes",
       "title": "sakuracat. 各类后缀域名",
-      "domain_count": 34
+      "domain_count": 44
     },
     {
       "id": "hyphenated",
@@ -82,7 +82,7 @@
     "both": 50,
     "cloudflare_only": 9,
     "namesilo_only": 13,
-    "operator_confirmation_only": 1
+    "operator_confirmation_only": 11
   },
   "scope": "Official root domains verified in account inventories or confirmed by the SakuraCat operator. Inventory sources describe where management was verified, not DNS hosting or migration state.",
   "availability_note": "Inventory membership and Cloudflare activity do not guarantee website availability or business-function health.",
@@ -111,6 +111,36 @@
       "namesilo_registration_status_observed": "Active"
     },
     {
+      "domain": "sakuracat.asia",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
+    },
+    {
+      "domain": "sakuracat.band",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
+    },
+    {
+      "domain": "sakuracat.bar",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
+    },
+    {
       "domain": "sakuracat.best",
       "category": "brand_or_service",
       "group": "sakuracat_suffixes",
@@ -118,6 +148,36 @@
         "namesilo"
       ],
       "namesilo_registration_status_observed": "Active"
+    },
+    {
+      "domain": "sakuracat.bid",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
+    },
+    {
+      "domain": "sakuracat.casa",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
+    },
+    {
+      "domain": "sakuracat.city",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
     },
     {
       "domain": "sakuracat.click",
@@ -129,6 +189,16 @@
       ],
       "cloudflare_status_observed": "活动",
       "namesilo_registration_status_observed": "Active"
+    },
+    {
+      "domain": "sakuracat.cloud",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
     },
     {
       "domain": "sakuracat.club",
@@ -161,6 +231,16 @@
       "https_root_observed": {
         "http_status": 200,
         "sakuracat_marker": true
+      }
+    },
+    {
+      "domain": "sakuracat.date",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
       }
     },
     {
@@ -220,6 +300,16 @@
       ],
       "cloudflare_status_observed": "活动",
       "namesilo_registration_status_observed": "Active"
+    },
+    {
+      "domain": "sakuracat.icu",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
     },
     {
       "domain": "sakuracat.ink",
@@ -419,6 +509,16 @@
         "namesilo"
       ],
       "namesilo_registration_status_observed": "Active"
+    },
+    {
+      "domain": "sakuracat.uk",
+      "category": "brand_or_service",
+      "group": "sakuracat_suffixes",
+      "inventory_sources": [],
+      "ownership_confirmation": {
+        "source": "SakuraCat operator statement",
+        "confirmed_on": "2026-11-30"
+      }
     },
     {
       "domain": "sakuracat.vip",

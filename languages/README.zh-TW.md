@@ -16,7 +16,7 @@
   <a href="../downloads/README.zh-TW.md"><strong>官方用戶端下載</strong></a>
 </p>
 
-<p><sub>73 個官方網域 &nbsp; / &nbsp; 最後更新：2026-10-12</sub></p>
+<p><sub>83 個官方網域 &nbsp; / &nbsp; 最後更新：2026-11-30</sub></p>
 
 [中國大陸直連](#mainland-direct) · [官方網域](#official-domains) · [中國大陸存取最佳化](#mainland-domains)
 
@@ -61,22 +61,25 @@
 
 ### 01 · `sakuracat.` 各類後綴
 
-**34 個網域** · 以下均為 SakuraCat 官方網域。
+**44 個網域** · 以下均為 SakuraCat 官方網域。
 
 | 網域 | 網域 | 網域 |
 | :--- | :--- | :--- |
-| `sakuracat.academy` | `sakuracat.best` | `sakuracat.click` |
-| `sakuracat.club` | `sakuracat.college` | `sakuracat.com` |
-| `sakuracat.earth` | `sakuracat.email` | `sakuracat.fans` |
-| `sakuracat.guide` | `sakuracat.help` | `sakuracat.house` |
+| `sakuracat.academy` | `sakuracat.asia` | `sakuracat.band` |
+| `sakuracat.bar` | `sakuracat.best` | `sakuracat.bid` |
+| `sakuracat.casa` | `sakuracat.city` | `sakuracat.click` |
+| `sakuracat.cloud` | `sakuracat.club` | `sakuracat.college` |
+| `sakuracat.com` | `sakuracat.date` | `sakuracat.earth` |
+| `sakuracat.email` | `sakuracat.fans` | `sakuracat.guide` |
+| `sakuracat.help` | `sakuracat.house` | `sakuracat.icu` |
 | `sakuracat.ink` | `sakuracat.io` | `sakuracat.land` |
 | `sakuracat.link` | `sakuracat.me` | `sakuracat.men` |
 | `sakuracat.network` | `sakuracat.one` | `sakuracat.ooo` |
 | `sakuracat.pizza` | `sakuracat.place` | `sakuracat.rip` |
 | `sakuracat.science` | `sakuracat.shop` | `sakuracat.space` |
 | `sakuracat.store` | `sakuracat.tech` | `sakuracat.tools` |
-| `sakuracat.top` | `sakuracat.vip` | `sakuracat.wiki` |
-| `sakuracat.world` |  |  |
+| `sakuracat.top` | `sakuracat.uk` | `sakuracat.vip` |
+| `sakuracat.wiki` | `sakuracat.world` |  |
 
 <a id="mainland-domains"></a>
 
