@@ -16,7 +16,7 @@
   <a href="downloads/README.md"><strong>官方客户端下载</strong></a>
 </p>
 
-<p><sub>73 个官方域名 &nbsp; / &nbsp; 最后更新：2026-10-12</sub></p>
+<p><sub>83 个官方域名 &nbsp; / &nbsp; 最后更新：2026-11-30</sub></p>
 
 [大陆直连](#mainland-direct) · [官方域名](#official-domains) · [大陆访问优化](#mainland-domains)
 
@@ -61,22 +61,25 @@
 
 ### 01 · `sakuracat.` 各类后缀
 
-**34 个域名** · 以下均为 SakuraCat 官方域名。
+**44 个域名** · 以下均为 SakuraCat 官方域名。
 
 | 域名 | 域名 | 域名 |
 | :--- | :--- | :--- |
-| `sakuracat.academy` | `sakuracat.best` | `sakuracat.click` |
-| `sakuracat.club` | `sakuracat.college` | `sakuracat.com` |
-| `sakuracat.earth` | `sakuracat.email` | `sakuracat.fans` |
-| `sakuracat.guide` | `sakuracat.help` | `sakuracat.house` |
+| `sakuracat.academy` | `sakuracat.asia` | `sakuracat.band` |
+| `sakuracat.bar` | `sakuracat.best` | `sakuracat.bid` |
+| `sakuracat.casa` | `sakuracat.city` | `sakuracat.click` |
+| `sakuracat.cloud` | `sakuracat.club` | `sakuracat.college` |
+| `sakuracat.com` | `sakuracat.date` | `sakuracat.earth` |
+| `sakuracat.email` | `sakuracat.fans` | `sakuracat.guide` |
+| `sakuracat.help` | `sakuracat.house` | `sakuracat.icu` |
 | `sakuracat.ink` | `sakuracat.io` | `sakuracat.land` |
 | `sakuracat.link` | `sakuracat.me` | `sakuracat.men` |
 | `sakuracat.network` | `sakuracat.one` | `sakuracat.ooo` |
 | `sakuracat.pizza` | `sakuracat.place` | `sakuracat.rip` |
 | `sakuracat.science` | `sakuracat.shop` | `sakuracat.space` |
 | `sakuracat.store` | `sakuracat.tech` | `sakuracat.tools` |
-| `sakuracat.top` | `sakuracat.vip` | `sakuracat.wiki` |
-| `sakuracat.world` |  |  |
+| `sakuracat.top` | `sakuracat.uk` | `sakuracat.vip` |
+| `sakuracat.wiki` | `sakuracat.world` |  |
 
 <a id="mainland-domains"></a>
 
