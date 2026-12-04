@@ -4,17 +4,17 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="README.zh-TW.md">繁體中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.vi.md">Tiếng Việt</a></p>
 
-<p align="center"><strong>v2.4.8</strong> · Windows、macOS、Android、Linux</p>
+<p align="center"><strong>v2.4.9</strong> · Windows、macOS、Android、Linux</p>
 
-<p align="center"><a href="https://github.com/MeowSecTechLLC/sakuracat/releases/tag/v2.4.8">GitHub v2.4.8 发布页</a></p>
+<p align="center"><a href="https://github.com/MeowSecTechLLC/sakuracat/releases/tag/v2.4.9">GitHub v2.4.9 发布页</a></p>
 
 | 平台 | 下载安装包 |
 | --- | --- |
-| **Windows** | **[下载 EXE](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.8/com.sakuracat.app-2.4.8-windows-setup.exe)** |
-| **macOS**<br><sub>Apple 芯片与 Intel</sub> | **[下载 DMG](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.8/com.sakuracat.app-2.4.8-macos-universal.dmg)** |
-| **Android / Android TV** | **[下载 APK](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.8/com.sakuracat.app-2.4.8-android.apk)** |
-| **iOS / iPadOS** | [查看发布说明中的 App Store 链接](https://github.com/MeowSecTechLLC/sakuracat/releases/tag/v2.4.8) |
-| **Linux**<br><sub>x86_64</sub> | **[下载 AppImage](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.8/com.sakuracat.app-2.4.8-linux-amd64.AppImage)** |
+| **Windows** | **[下载 EXE](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.9/com.sakuracat.app-2.4.9-windows-setup.exe)** |
+| **macOS**<br><sub>Apple 芯片与 Intel</sub> | **[下载 DMG](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.9/com.sakuracat.app-2.4.9-macos-universal.dmg)** |
+| **Android / Android TV** | **[下载 APK](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.9/com.sakuracat.app-2.4.9-android.apk)** |
+| **iOS / iPadOS** | [查看发布说明中的 App Store 链接](https://github.com/MeowSecTechLLC/sakuracat/releases/tag/v2.4.9) |
+| **Linux**<br><sub>x86_64</sub> | **[下载 AppImage](https://github.com/MeowSecTechLLC/sakuracat/releases/download/v2.4.9/com.sakuracat.app-2.4.9-linux-amd64.AppImage)** |
 
 <details>
 <summary><strong>安装与使用教程</strong></summary>
